@@ -23,7 +23,7 @@ pub(crate) mod array_comparison;
 #[cfg(feature = "i-implement-a-third-party-backend-and-opt-into-breaking-changes")]
 pub mod array_comparison;
 pub(crate) mod assume_not_null;
-pub(crate) mod bound;
+pub mod bound;
 mod coerce;
 pub(crate) mod count;
 #[cfg(not(feature = "i-implement-a-third-party-backend-and-opt-into-breaking-changes"))]
